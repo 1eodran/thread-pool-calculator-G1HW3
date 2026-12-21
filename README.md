@@ -4,7 +4,7 @@
 
 클라이언트 4개가 각자 1,000개씩 보내는 사칙연산 수식을 서버가 스레드 풀로 나눠 계산해 돌려주는 프로그램입니다. 서버는 수식을 파싱 트리로 바꿔 연산자 우선순위대로 계산합니다.
 
-데이터통신 과제 시리즈: [캐시 서버 파일 전송 (G1HW2)](https://github.com/1eodran/cache-file-server) · **스레드 풀 수식 계산 서버 (G1HW3)** · [청크 기반 파일 전송 (G1HW4)](https://github.com/1eodran/chunk-file-transfer)
+데이터통신 과제 시리즈: [캐시 서버 파일 전송 (G1HW2)](https://github.com/1eodran/cache-file-server-G1HW2) · **스레드 풀 수식 계산 서버 (G1HW3)** · [청크 기반 파일 전송 (G1HW4)](https://github.com/1eodran/chunk-file-transfer-G1HW4)
 
 [역할](#역할) · [구조](#구조) · [구현 내용](#구현-내용) · [실행 방법](#실행-방법) · [실행 결과](#실행-결과) · [한계](#한계)
 
