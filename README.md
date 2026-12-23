@@ -92,7 +92,6 @@ Python 3만 있으면 됩니다. 과제에서는 서버를 Google Cloud(Debian, 
 | `server.py`, `client.py`, `Expression*.txt` | 제출한 코드와 수식 파일 |
 | `logs/` | 과제 때 실행한 로그 |
 | `dev/` | 개발 중 팀원별로 작업한 코드 |
-| `HW3description.pdf` | 과제 설명서 |
 
 ## 한계
 
